@@ -1,0 +1,6 @@
+{
+  "name": "StockSim",
+  "description": "Simulated wealth, day-trading, global business builder, and real-world rewards simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
